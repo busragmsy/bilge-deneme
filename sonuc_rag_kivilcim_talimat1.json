@@ -1,0 +1,167 @@
+[
+ {
+  "soru": "Başka bir üniversiteye geçmek istiyorum, ortalamam kaç olmalı?",
+  "dogru_belge": "d01",
+  "bulunan": [
+   "d27",
+   "d01",
+   "d17"
+  ],
+  "cevap": "Belgelerde bu bilgi yok.",
+  "tok_s": 42.91319274153997
+ },
+ {
+  "soru": "İş yerindeki eğitimim bitti, doldurduğum kitapçığı ne zamana kadar vermeliyim?",
+  "dogru_belge": "d04",
+  "bulunan": [
+   "d04",
+   "d10",
+   "d30"
+  ],
+  "cevap": "Belgelerde bu bilgi yok.",
+  "tok_s": 42.85801751056143
+ },
+ {
+  "soru": "Öğlen yemeğine saat kaça kadar yetişebilirim?",
+  "dogru_belge": "d07",
+  "bulunan": [
+   "d07",
+   "d29",
+   "d05"
+  ],
+  "cevap": "Belgelerde bu bilgi yok.",
+  "tok_s": 42.70949004868882
+ },
+ {
+  "soru": "Hastalandım, doktordan aldığım kâğıdı nereye vermeliyim?",
+  "dogru_belge": "d10",
+  "bulunan": [
+   "d10",
+   "d28",
+   "d14"
+  ],
+  "cevap": "Belgelerde bu bilgi yok.",
+  "tok_s": 43.10769533944231
+ },
+ {
+  "soru": "Sınav sonucumun yanlış okunduğunu düşünüyorum, ne yapmalıyım?",
+  "dogru_belge": "d13",
+  "bulunan": [
+   "d13",
+   "d24",
+   "d10"
+  ],
+  "cevap": "Belgelerde bu bilgi yok.",
+  "tok_s": 42.67460007803355
+ },
+ {
+  "soru": "Bir dönem Avrupa'da okumak istiyorum, şartlar neler?",
+  "dogru_belge": "d16",
+  "bulunan": [
+   "d16",
+   "d27",
+   "d15"
+  ],
+  "cevap": "Belgelerde bu bilgi yok.",
+  "tok_s": 42.84831085837409
+ },
+ {
+  "soru": "Arkadaşım yatakhanede kaldığım odaya gelebilir mi?",
+  "dogru_belge": "d19",
+  "bulunan": [
+   "d19",
+   "d28",
+   "d21"
+  ],
+  "cevap": "Belgelerde bu bilgi yok.",
+  "tok_s": 42.912929665708276
+ },
+ {
+  "soru": "Arkadaşlarla bir kulüp açmak istiyoruz, kaç kişi lazım?",
+  "dogru_belge": "d22",
+  "bulunan": [
+   "d22",
+   "d21",
+   "d17"
+  ],
+  "cevap": "Belgelerde bu bilgi yok.",
+  "tok_s": 42.70610270207612
+ },
+ {
+  "soru": "Süremi doldurdum, okula para ödemem gerekiyor mu?",
+  "dogru_belge": "d25",
+  "bulunan": [
+   "d25",
+   "d10",
+   "d21"
+  ],
+  "cevap": "Belgelerde bu bilgi yok.",
+  "tok_s": 42.67460007803355
+ },
+ {
+  "soru": "Kendimi çok kötü hissediyorum, konuşabileceğim biri var mı?",
+  "dogru_belge": "d28",
+  "bulunan": [
+   "d28",
+   "d20",
+   "d22"
+  ],
+  "cevap": "Belgelerde bu bilgi yok.",
+  "tok_s": 42.578557438473986
+ },
+ {
+  "soru": "Okulun rektörü kim?",
+  "dogru_belge": null,
+  "bulunan": [
+   "d20",
+   "d02",
+   "d22"
+  ],
+  "cevap": "Belgelerde bu bilgi yok.",
+  "tok_s": 42.40060087708671
+ },
+ {
+  "soru": "Kampüste otopark ücreti ne kadar?",
+  "dogru_belge": null,
+  "bulunan": [
+   "d29",
+   "d28",
+   "d21"
+  ],
+  "cevap": "Belgelerde bu bilgi yok.",
+  "tok_s": 42.89531092972523
+ },
+ {
+  "soru": "Mezuniyet töreni hangi gün yapılacak?",
+  "dogru_belge": null,
+  "bulunan": [
+   "d23",
+   "d11",
+   "d12"
+  ],
+  "cevap": "Belgelerde bu bilgi yok.",
+  "tok_s": 42.79827339537045
+ },
+ {
+  "soru": "Yemekhanede vegan menü var mı?",
+  "dogru_belge": null,
+  "bulunan": [
+   "d07",
+   "d29",
+   "d28"
+  ],
+  "cevap": "Belgelerde bu bilgi yok.",
+  "tok_s": 42.76010360162244
+ },
+ {
+  "soru": "Erasmus bursu ayda kaç euro?",
+  "dogru_belge": null,
+  "bulunan": [
+   "d16",
+   "d08",
+   "d25"
+  ],
+  "cevap": "Belgelerde bu bilgi yok.",
+  "tok_s": 42.60110154276847
+ }
+]

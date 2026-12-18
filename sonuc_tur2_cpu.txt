@@ -1,0 +1,1 @@
+CPU: 10.7 tok/s, istem 53.4 tok/s, toplam 8.0 sn

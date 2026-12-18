@@ -1,0 +1,645 @@
+{
+ "ozet": {
+  "bilge": [
+   25,
+   30
+  ],
+  "bm25": [
+   3,
+   6
+  ],
+  "bm25_kok5": [
+   8,
+   13
+  ]
+ },
+ "satirlar": [
+  {
+   "soru": "Başka bir üniversiteye geçmek istiyorum, ortalamam kaç olmalı?",
+   "dogru": "d01",
+   "bilge": [
+    "d27",
+    "d01",
+    "d17"
+   ],
+   "skor": 0.674,
+   "bm25": [
+    "d09",
+    "d21",
+    "d29"
+   ],
+   "bm25_kok5": [
+    "d23",
+    "d20",
+    "d02"
+   ]
+  },
+  {
+   "soru": "Okuduğum bölümü bu okulun içinde başka bir bölümle değiştirebilir miyim?",
+   "dogru": "d02",
+   "bilge": [
+    "d02",
+    "d26",
+    "d12"
+   ],
+   "skor": 0.618,
+   "bm25": [
+    "d30",
+    "d26",
+    "d04"
+   ],
+   "bm25_kok5": [
+    "d02",
+    "d10",
+    "d03"
+   ]
+  },
+  {
+   "soru": "Yazın şirkette kaç gün çalışmam gerekiyor ki mezun olabileyim?",
+   "dogru": "d03",
+   "bilge": [
+    "d03",
+    "d23",
+    "d10"
+   ],
+   "skor": 0.647,
+   "bm25": [
+    "d06",
+    "d18",
+    "d30"
+   ],
+   "bm25_kok5": [
+    "d23",
+    "d29",
+    "d06"
+   ]
+  },
+  {
+   "soru": "İş yerindeki eğitimim bitti, doldurduğum kitapçığı ne zamana kadar vermeliyim?",
+   "dogru": "d04",
+   "bilge": [
+    "d10",
+    "d04",
+    "d06"
+   ],
+   "skor": 0.646,
+   "bm25": [
+    "d19",
+    "d04",
+    "d11"
+   ],
+   "bm25_kok5": [
+    "d24",
+    "d10",
+    "d06"
+   ]
+  },
+  {
+   "soru": "Cumartesi akşam altıdan sonra ders çalışacak yer açık mı?",
+   "dogru": "d05",
+   "bilge": [
+    "d05",
+    "d29",
+    "d26"
+   ],
+   "skor": 0.564,
+   "bm25": [
+    "d26",
+    "d25",
+    "d19"
+   ],
+   "bm25_kok5": [
+    "d26",
+    "d29",
+    "d25"
+   ]
+  },
+  {
+   "soru": "Aldığım romanı geç getirirsem ne olur?",
+   "dogru": "d06",
+   "bilge": [
+    "d06",
+    "d04",
+    "d10"
+   ],
+   "skor": 0.629,
+   "bm25": [
+    "d04",
+    "d03",
+    "d01"
+   ],
+   "bm25_kok5": [
+    "d04",
+    "d03",
+    "d01"
+   ]
+  },
+  {
+   "soru": "Öğlen yemeğine saat kaça kadar yetişebilirim?",
+   "dogru": "d07",
+   "bilge": [
+    "d07",
+    "d29",
+    "d05"
+   ],
+   "skor": 0.652,
+   "bm25": [
+    "d05",
+    "d19",
+    "d04"
+   ],
+   "bm25_kok5": [
+    "d07",
+    "d05",
+    "d19"
+   ]
+  },
+  {
+   "soru": "Ailemin maddi durumu iyi değil, okuldan para desteği alabilir miyim?",
+   "dogru": "d08",
+   "bilge": [
+    "d08",
+    "d17",
+    "d27"
+   ],
+   "skor": 0.58,
+   "bm25": [
+    "d01",
+    "d02",
+    "d03"
+   ],
+   "bm25_kok5": [
+    "d24",
+    "d01",
+    "d02"
+   ]
+  },
+  {
+   "soru": "Bir derse kaç kez gitmezsem sınava alınmam?",
+   "dogru": "d09",
+   "bilge": [
+    "d09",
+    "d11",
+    "d27"
+   ],
+   "skor": 0.605,
+   "bm25": [
+    "d21",
+    "d24",
+    "d09"
+   ],
+   "bm25_kok5": [
+    "d21",
+    "d09",
+    "d24"
+   ]
+  },
+  {
+   "soru": "Hastalandım, doktordan aldığım kâğıdı nereye vermeliyim?",
+   "dogru": "d10",
+   "bilge": [
+    "d10",
+    "d04",
+    "d24"
+   ],
+   "skor": 0.566,
+   "bm25": [
+    "d13",
+    "d01",
+    "d02"
+   ],
+   "bm25_kok5": [
+    "d13",
+    "d15",
+    "d24"
+   ]
+  },
+  {
+   "soru": "Ara sınav günü hastanedeydim, sınava sonradan girebilir miyim?",
+   "dogru": "d11",
+   "bilge": [
+    "d11",
+    "d10",
+    "d12"
+   ],
+   "skor": 0.62,
+   "bm25": [
+    "d13",
+    "d10",
+    "d12"
+   ],
+   "bm25_kok5": [
+    "d11",
+    "d13",
+    "d12"
+   ]
+  },
+  {
+   "soru": "Dersten kaldım, yaz başında ikinci bir şansım var mı?",
+   "dogru": "d12",
+   "bilge": [
+    "d17",
+    "d12",
+    "d03"
+   ],
+   "skor": 0.579,
+   "bm25": [
+    "d09",
+    "d03",
+    "d24"
+   ],
+   "bm25_kok5": [
+    "d09",
+    "d03",
+    "d24"
+   ]
+  },
+  {
+   "soru": "Sınav sonucumun yanlış okunduğunu düşünüyorum, ne yapmalıyım?",
+   "dogru": "d13",
+   "bilge": [
+    "d12",
+    "d13",
+    "d11"
+   ],
+   "skor": 0.599,
+   "bm25": [
+    "d13",
+    "d10",
+    "d01"
+   ],
+   "bm25_kok5": [
+    "d11",
+    "d09",
+    "d12"
+   ]
+  },
+  {
+   "soru": "İş başvurusu için okuduğumu gösteren bir kâğıda ihtiyacım var.",
+   "dogru": "d14",
+   "bilge": [
+    "d14",
+    "d08",
+    "d24"
+   ],
+   "skor": 0.58,
+   "bm25": [
+    "d21",
+    "d03",
+    "d22"
+   ],
+   "bm25_kok5": [
+    "d13",
+    "d21",
+    "d16"
+   ]
+  },
+  {
+   "soru": "Bir süre okula ara vermem gerekiyor, askere gideceğim.",
+   "dogru": "d15",
+   "bilge": [
+    "d15",
+    "d23",
+    "d03"
+   ],
+   "skor": 0.566,
+   "bm25": [
+    "d09",
+    "d21",
+    "d29"
+   ],
+   "bm25_kok5": [
+    "d15",
+    "d21",
+    "d03"
+   ]
+  },
+  {
+   "soru": "Bir dönem Avrupa'da okumak istiyorum, şartlar neler?",
+   "dogru": "d16",
+   "bilge": [
+    "d16",
+    "d27",
+    "d17"
+   ],
+   "skor": 0.609,
+   "bm25": [
+    "d15",
+    "d25",
+    "d07"
+   ],
+   "bm25_kok5": [
+    "d12",
+    "d21",
+    "d04"
+   ]
+  },
+  {
+   "soru": "Aynı anda iki bölümden diploma almak mümkün mü?",
+   "dogru": "d17",
+   "bilge": [
+    "d17",
+    "d23",
+    "d24"
+   ],
+   "skor": 0.582,
+   "bm25": [
+    "d24",
+    "d23",
+    "d27"
+   ],
+   "bm25_kok5": [
+    "d24",
+    "d23",
+    "d02"
+   ]
+  },
+  {
+   "soru": "İkinci diploma değil ama başka bir alanda sertifika almak istiyorum.",
+   "dogru": "d18",
+   "bilge": [
+    "d24",
+    "d18",
+    "d23"
+   ],
+   "skor": 0.61,
+   "bm25": [
+    "d24",
+    "d27",
+    "d23"
+   ],
+   "bm25_kok5": [
+    "d24",
+    "d18",
+    "d27"
+   ]
+  },
+  {
+   "soru": "Arkadaşım yatakhanede kaldığım odaya gelebilir mi?",
+   "dogru": "d19",
+   "bilge": [
+    "d19",
+    "d01",
+    "d22"
+   ],
+   "skor": 0.546,
+   "bm25": [
+    "d01",
+    "d02",
+    "d03"
+   ],
+   "bm25_kok5": [
+    "d01",
+    "d02",
+    "d03"
+   ]
+  },
+  {
+   "soru": "Okulun internetine giremiyorum, parolamı hatırlamıyorum.",
+   "dogru": "d20",
+   "bilge": [
+    "d20",
+    "d14",
+    "d24"
+   ],
+   "skor": 0.623,
+   "bm25": [
+    "d01",
+    "d02",
+    "d03"
+   ],
+   "bm25_kok5": [
+    "d28",
+    "d09",
+    "d01"
+   ]
+  },
+  {
+   "soru": "Okulda bedava egzersiz yapabileceğim bir yer var mı?",
+   "dogru": "d21",
+   "bilge": [
+    "d21",
+    "d14",
+    "d26"
+   ],
+   "skor": 0.631,
+   "bm25": [
+    "d09",
+    "d21",
+    "d29"
+   ],
+   "bm25_kok5": [
+    "d09",
+    "d21",
+    "d29"
+   ]
+  },
+  {
+   "soru": "Arkadaşlarla bir kulüp açmak istiyoruz, kaç kişi lazım?",
+   "dogru": "d22",
+   "bilge": [
+    "d22",
+    "d16",
+    "d21"
+   ],
+   "skor": 0.601,
+   "bm25": [
+    "d09",
+    "d21",
+    "d29"
+   ],
+   "bm25_kok5": [
+    "d09",
+    "d21",
+    "d29"
+   ]
+  },
+  {
+   "soru": "Okulu bitirmek için kaç kredi tamamlamam gerekiyor?",
+   "dogru": "d23",
+   "bilge": [
+    "d23",
+    "d27",
+    "d09"
+   ],
+   "skor": 0.667,
+   "bm25": [
+    "d21",
+    "d18",
+    "d16"
+   ],
+   "bm25_kok5": [
+    "d23",
+    "d03",
+    "d21"
+   ]
+  },
+  {
+   "soru": "Bitirme belgemi kaybettim, yenisini çıkarabilir miyim?",
+   "dogru": "d24",
+   "bilge": [
+    "d24",
+    "d14",
+    "d11"
+   ],
+   "skor": 0.68,
+   "bm25": [
+    "d01",
+    "d02",
+    "d03"
+   ],
+   "bm25_kok5": [
+    "d24",
+    "d03",
+    "d08"
+   ]
+  },
+  {
+   "soru": "Süremi doldurdum, okula para ödemem gerekiyor mu?",
+   "dogru": "d25",
+   "bilge": [
+    "d25",
+    "d21",
+    "d08"
+   ],
+   "skor": 0.631,
+   "bm25": [
+    "d01",
+    "d02",
+    "d03"
+   ],
+   "bm25_kok5": [
+    "d15",
+    "d27",
+    "d21"
+   ]
+  },
+  {
+   "soru": "Dönemin başında dersimi değiştirmeyi unuttum, hâlâ fırsatım var mı?",
+   "dogru": "d26",
+   "bilge": [
+    "d26",
+    "d12",
+    "d27"
+   ],
+   "skor": 0.569,
+   "bm25": [
+    "d26",
+    "d25",
+    "d17"
+   ],
+   "bm25_kok5": [
+    "d25",
+    "d26",
+    "d27"
+   ]
+  },
+  {
+   "soru": "İkinci sınıftayım ama dördüncü sınıfın bir dersini almak istiyorum.",
+   "dogru": "d27",
+   "bilge": [
+    "d27",
+    "d17",
+    "d26"
+   ],
+   "skor": 0.603,
+   "bm25": [
+    "d27",
+    "d24",
+    "d17"
+   ],
+   "bm25_kok5": [
+    "d17",
+    "d27",
+    "d03"
+   ]
+  },
+  {
+   "soru": "Kendimi çok kötü hissediyorum, konuşabileceğim biri var mı?",
+   "dogru": "d28",
+   "bilge": [
+    "d28",
+    "d13",
+    "d01"
+   ],
+   "skor": 0.451,
+   "bm25": [
+    "d01",
+    "d02",
+    "d03"
+   ],
+   "bm25_kok5": [
+    "d30",
+    "d10",
+    "d01"
+   ]
+  },
+  {
+   "soru": "Metrodan inince fakülteye nasıl giderim, pazar günü de olur mu?",
+   "dogru": "d29",
+   "bilge": [
+    "d29",
+    "d11",
+    "d26"
+   ],
+   "skor": 0.611,
+   "bm25": [
+    "d15",
+    "d11",
+    "d13"
+   ],
+   "bm25_kok5": [
+    "d29",
+    "d15",
+    "d11"
+   ]
+  },
+  {
+   "soru": "Hakkımda şikâyet var ve kendimi anlatmam istendi, ne kadar sürem var?",
+   "dogru": "d30",
+   "bilge": [
+    "d30",
+    "d10",
+    "d13"
+   ],
+   "skor": 0.571,
+   "bm25": [
+    "d19",
+    "d04",
+    "d17"
+   ],
+   "bm25_kok5": [
+    "d30",
+    "d10",
+    "d08"
+   ]
+  }
+ ],
+ "cevapsiz": [
+  {
+   "soru": "Okulun rektörü kim?",
+   "en_yakin": "d13",
+   "skor": 0.424
+  },
+  {
+   "soru": "Kampüste otopark ücreti ne kadar?",
+   "en_yakin": "d28",
+   "skor": 0.504
+  },
+  {
+   "soru": "Mezuniyet töreni hangi gün yapılacak?",
+   "en_yakin": "d23",
+   "skor": 0.577
+  },
+  {
+   "soru": "Yemekhanede vegan menü var mı?",
+   "en_yakin": "d07",
+   "skor": 0.497
+  },
+  {
+   "soru": "Erasmus bursu ayda kaç euro?",
+   "en_yakin": "d16",
+   "skor": 0.654
+  }
+ ]
+}

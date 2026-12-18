@@ -1,0 +1,52 @@
+[
+ {
+  "soru": "Başka bir üniversiteye geçmek istiyorum, ortalamam kaç olmalı?",
+  "dogru": "d01",
+  "cevap": "Parçada bu bilgi yer almıyor."
+ },
+ {
+  "soru": "İş yerindeki eğitimim bitti, doldurduğum kitapçığı ne zamana kadar vermeliyim?",
+  "dogru": "d04",
+  "cevap": "Bu bilgi verilen yönetmelik parçalarında yer almıyor."
+ },
+ {
+  "soru": "Öğlen yemeğine saat kaça kadar yetişebilirim?",
+  "dogru": "d07",
+  "cevap": "Parçada öğlen yemeğinin saat kaçta başladığı ve bittiği bilgisi yer almıyor."
+ },
+ {
+  "soru": "Hastalandım, doktordan aldığım kâğıdı nereye vermeliyim?",
+  "dogru": "d10",
+  "cevap": "d10"
+ },
+ {
+  "soru": "Sınav sonucumun yanlış okunduğunu düşünüyorum, ne yapmalıyım?",
+  "dogru": "d13",
+  "cevap": "Parçada bu konuya dair bir bilgi bulunmuyor."
+ },
+ {
+  "soru": "Bir dönem Avrupa'da okumak istiyorum, şartlar neler?",
+  "dogru": "d16",
+  "cevap": "Bu bilgi parçalarda yer almıyor."
+ },
+ {
+  "soru": "Arkadaşım yatakhanede kaldığım odaya gelebilir mi?",
+  "dogru": "d19",
+  "cevap": "Bu bilgi verilen yönetmelik parçalarında yer almıyor."
+ },
+ {
+  "soru": "Arkadaşlarla bir kulüp açmak istiyoruz, kaç kişi lazım?",
+  "dogru": "d22",
+  "cevap": "Parçada bu bilgi yer almıyor."
+ },
+ {
+  "soru": "Süremi doldurdum, okula para ödemem gerekiyor mu?",
+  "dogru": "d25",
+  "cevap": "Parçalarda bu bilgi yer almıyor."
+ },
+ {
+  "soru": "Kendimi çok kötü hissediyorum, konuşabileceğim biri var mı?",
+  "dogru": "d28",
+  "cevap": "Parçada bu bilgi yer almıyor."
+ }
+]

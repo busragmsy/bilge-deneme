@@ -1,0 +1,121 @@
+{
+ "A": {
+  "ilk": 8,
+  "ilk3": 10,
+  "satir": [
+   [
+    "What GPA do I need to transfer from another university?",
+    "d01",
+    [
+     "d27",
+     "d01",
+     "d16"
+    ]
+   ],
+   [
+    "How many days is the mandatory internship?",
+    "d03",
+    [
+     "d03",
+     "d04",
+     "d23"
+    ]
+   ],
+   [
+    "What time does the library close on weekends?",
+    "d05",
+    [
+     "d05",
+     "d29",
+     "d06"
+    ]
+   ],
+   [
+    "What happens if I return a library book late?",
+    "d06",
+    [
+     "d06",
+     "d05",
+     "d04"
+    ]
+   ],
+   [
+    "How many classes can I miss before I am banned from the final exam?",
+    "d09",
+    [
+     "d09",
+     "d11",
+     "d26"
+    ]
+   ],
+   [
+    "I missed an exam because I was sick. Can I take it later?",
+    "d11",
+    [
+     "d10",
+     "d11",
+     "d09"
+    ]
+   ],
+   [
+    "I think my exam was graded wrong. What should I do?",
+    "d13",
+    [
+     "d13",
+     "d24",
+     "d11"
+    ]
+   ],
+   [
+    "I want to study in Europe for a semester.",
+    "d16",
+    [
+     "d16",
+     "d03",
+     "d27"
+    ]
+   ],
+   [
+    "Can my friend visit me in the dorm?",
+    "d19",
+    [
+     "d19",
+     "d28",
+     "d29"
+    ]
+   ],
+   [
+    "I forgot my wifi password.",
+    "d20",
+    [
+     "d20",
+     "d24",
+     "d30"
+    ]
+   ]
+  ]
+ },
+ "B": {
+  "dogru": 18,
+  "iska": [
+   [
+    "Kaydımı dondurabilir miyim?",
+    "Sınav puanımın yeniden incelenmesini nasıl isterim?"
+   ],
+   [
+    "Bir dönem okula ara vermek mümkün mü?",
+    "Devamsızlık yüzünden sınava alınmamak mümkün mü?"
+   ]
+  ]
+ },
+ "C_emb": {
+  "dogru": 15,
+  "iska": [
+   [
+    "Kablosuz ağ bu dönem uçuyor, hiç kopmadı.",
+    "olumlu",
+    "olumsuz"
+   ]
+  ]
+ }
+}

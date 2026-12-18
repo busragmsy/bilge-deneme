@@ -1,0 +1,167 @@
+[
+ {
+  "soru": "Başka bir üniversiteye geçmek istiyorum, ortalamam kaç olmalı?",
+  "dogru_belge": "d01",
+  "bulunan": [
+   "d27",
+   "d01",
+   "d17"
+  ],
+  "cevap": "[d01]",
+  "tok_s": 40.376714748604485
+ },
+ {
+  "soru": "İş yerindeki eğitimim bitti, doldurduğum kitapçığı ne zamana kadar vermeliyim?",
+  "dogru_belge": "d04",
+  "bulunan": [
+   "d04",
+   "d10",
+   "d30"
+  ],
+  "cevap": "Bu bilgi belgelerinizde yer almıyor.",
+  "tok_s": 42.167150584918616
+ },
+ {
+  "soru": "Öğlen yemeğine saat kaça kadar yetişebilirim?",
+  "dogru_belge": "d07",
+  "bulunan": [
+   "d07",
+   "d29",
+   "d05"
+  ],
+  "cevap": "[ d07 ]",
+  "tok_s": 42.12255557544676
+ },
+ {
+  "soru": "Hastalandım, doktordan aldığım kâğıdı nereye vermeliyim?",
+  "dogru_belge": "d10",
+  "bulunan": [
+   "d10",
+   "d28",
+   "d14"
+  ],
+  "cevap": "Sağlık raporu belgenizi bölüm sekreterliğine teslim etmelisiniz. [d10]\n\nBu bilgi belgelerinizde yer alıyor; başka bir ayrıntıya gerek yok.",
+  "tok_s": 42.651574872633574
+ },
+ {
+  "soru": "Sınav sonucumun yanlış okunduğunu düşünüyorum, ne yapmalıyım?",
+  "dogru_belge": "d13",
+  "bulunan": [
+   "d13",
+   "d24",
+   "d10"
+  ],
+  "cevap": "Bu bilgi belgedeki parçalarda yer almıyor.",
+  "tok_s": 42.44682356270339
+ },
+ {
+  "soru": "Bir dönem Avrupa'da okumak istiyorum, şartlar neler?",
+  "dogru_belge": "d16",
+  "bulunan": [
+   "d16",
+   "d27",
+   "d15"
+  ],
+  "cevap": "Parçalardaki bilgiler Avrupa'da okumak isteyen bir öğrencinin şartları hakkında cevap vermiyor. [d16] Erasmus başvurusu ve [d15] kayıt dondurma şartlarını anlatıyor; [d27] ise üst dönemden ders alma koşuluna değiniyor.",
+  "tok_s": 42.28937775409573
+ },
+ {
+  "soru": "Arkadaşım yatakhanede kaldığım odaya gelebilir mi?",
+  "dogru_belge": "d19",
+  "bulunan": [
+   "d19",
+   "d28",
+   "d21"
+  ],
+  "cevap": "Bu bilgi belgelerinizde yer almıyor.",
+  "tok_s": 42.393410852713174
+ },
+ {
+  "soru": "Arkadaşlarla bir kulüp açmak istiyoruz, kaç kişi lazım?",
+  "dogru_belge": "d22",
+  "bulunan": [
+   "d22",
+   "d21",
+   "d17"
+  ],
+  "cevap": "Bu bilgi mevcut parçalarda yer almıyor.",
+  "tok_s": 42.69900404573063
+ },
+ {
+  "soru": "Süremi doldurdum, okula para ödemem gerekiyor mu?",
+  "dogru_belge": "d25",
+  "bulunan": [
+   "d25",
+   "d10",
+   "d21"
+  ],
+  "cevap": "Parçalardaki bilgiler sorunun cevabını vermiyor. [d25] harç ücretinin normal süreyi aşan öğrencilere uygulandığını, [d10] ise sağlık raporu teslim süresini anlatıyor. Süreyi doldurduğunuz için herhangi bir harç ücreti ödemeniz gerekip gerekmediği bu belgelerde yer almıyor.",
+  "tok_s": 42.55869695484012
+ },
+ {
+  "soru": "Kendimi çok kötü hissediyorum, konuşabileceğim biri var mı?",
+  "dogru_belge": "d28",
+  "bulunan": [
+   "d28",
+   "d20",
+   "d22"
+  ],
+  "cevap": "[d28]\n\nKampüste psikolojik danışmanlık hizmeti ücretsizdir ve gizlilik esasına göre yürütülür. Randevu, sağlık merkezinin internet sayfasından alınır.",
+  "tok_s": 42.84011324690806
+ },
+ {
+  "soru": "Okulun rektörü kim?",
+  "dogru_belge": null,
+  "bulunan": [
+   "d20",
+   "d02",
+   "d22"
+  ],
+  "cevap": "Bu bilgi sağlanan parçalarda yer almıyor.",
+  "tok_s": 42.77480136451616
+ },
+ {
+  "soru": "Kampüste otopark ücreti ne kadar?",
+  "dogru_belge": null,
+  "bulunan": [
+   "d29",
+   "d28",
+   "d21"
+  ],
+  "cevap": "Bu bilgi sağlanan parçalarda yer almıyor.",
+  "tok_s": 42.39713395374473
+ },
+ {
+  "soru": "Mezuniyet töreni hangi gün yapılacak?",
+  "dogru_belge": null,
+  "bulunan": [
+   "d23",
+   "d11",
+   "d12"
+  ],
+  "cevap": "Bu bilgi sağlanan parçalarda yer almıyor.",
+  "tok_s": 42.204332274708
+ },
+ {
+  "soru": "Yemekhanede vegan menü var mı?",
+  "dogru_belge": null,
+  "bulunan": [
+   "d07",
+   "d29",
+   "d28"
+  ],
+  "cevap": "Bu bilgi elimizdeki parçalarda yer almıyor.",
+  "tok_s": 42.74075063443301
+ },
+ {
+  "soru": "Erasmus bursu ayda kaç euro?",
+  "dogru_belge": null,
+  "bulunan": [
+   "d16",
+   "d08",
+   "d25"
+  ],
+  "cevap": "Bu bilgi belgeler arasında yer almıyor.",
+  "tok_s": 42.474181765226994
+ }
+]

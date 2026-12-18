@@ -1,0 +1,72 @@
+[
+ {
+  "soru": "Türkiye'nin başkenti neresidir? Tek kelimeyle cevap ver.",
+  "beklenen": "Ankara",
+  "cevap": "Ankara",
+  "tok_s": 16.774301769688837,
+  "sn": 0.5
+ },
+ {
+  "soru": "'Damlaya damlaya göl olur' ne demek? Bir cümleyle açıkla.",
+  "beklenen": "küçük birikimler zamanla büyük sonuç verir",
+  "cevap": "Küçük ve önemsiz görünen şeylerin zamanla birikerek büyük sonuçlar doğurabileceğini anlatır.",
+  "tok_s": 42.09728682986382,
+  "sn": 0.4
+ },
+ {
+  "soru": "Bana mercimek çorbası için malzeme listesi yaz.",
+  "beklenen": "mercimek, soğan, havuç/patates, salça, su/et suyu, yağ, baharat",
+  "cevap": "Mercimek çorbası için temel malzemeler:\n\n- 1 su bardağı kırmızı mercimek\n- 1 orta boy kuru soğan\n- 1 orta boy havuç\n- 1 orta boy patates (isteğe bağlı)\n- 1 yemek kaşığı sıvı yağ veya tereyağı\n- 1 yemek kaşığı un (koyulaştırmak için)\n- 1 tatlı kaşığı tuz\n- 1 çay kaşığı karabiber\n- 1 çay kaşığı kimyon (isteğe bağlı)\n- 6-7 su bardağı sıcak su veya et suyu\n- Yarım demet maydanoz\n\nİsteğe bağlı olarak bir tutam şeker de eklenebilir; mercimeklerin hafif acımsı tadını dengeler.",
+  "tok_s": 42.75152947871863,
+  "sn": 3.0
+ },
+ {
+  "soru": "Bir öğretmenden staj yeri için referans mektubu isteyen kısa ve kibar bir e-posta yaz.",
+  "beklenen": "kibar, kısa, konu ve rica net",
+  "cevap": "Konu: Referans Mektubu Talebi Hakkında\n\nSayın [Öğretmenin Adı],\n\nUmarım her şey yolundadır.\n\n[Üniversite Adı]’nda [Bölüm Adı] bölümünde [sınıf] sınıf öğrencinizim. Staj başvurum için sizin referans mektubuna ihtiyacım var. Uygun olduğunuz bir zamanda birkaç dakikanızı ayırabilir misiniz?\n\nGerekirse sizinle ilgili bilgi ve belgeleri ekte paylaşıyorum. Mektubunuzu [tarih] tarihine kadar iletebilirseniz çok memnun olurum.\n\nŞimdiden teşekkür ederim.\n\nSaygılarımla,\n[Adınız Soyadınız]\n[Öğrenci Numaranız]",
+  "tok_s": 43.27882005290836,
+  "sn": 2.5
+ },
+ {
+  "soru": "'The meeting was postponed due to unforeseen circumstances.' cümlesini Türkçeye çevir.",
+  "beklenen": "Toplantı öngörülemeyen nedenlerle ertelendi.",
+  "cevap": "Toplantı, beklenmedik sebeplerden dolayı ertelendi.",
+  "tok_s": 43.29646948217423,
+  "sn": 0.2
+ },
+ {
+  "soru": "Bir sınıfta 12 kız ve 18 erkek var. Kızların oranı yüzde kaçtır?",
+  "beklenen": "40",
+  "cevap": "Toplam öğrenci: 12 + 18 = 30. Kızların oranı: 12 / 30 = 0,4. Yüzde olarak: %40.\n\nCevap: %40",
+  "tok_s": 43.79392708429503,
+  "sn": 0.9
+ },
+ {
+  "soru": "Docker image ile container arasındaki fark nedir? İki cümleyle anlat.",
+  "beklenen": "image şablon/tarif, container çalışan örnek",
+  "cevap": "Docker image, bir uygulamanın çalışması için gereken her şeyi (kod, kütüphaneler, çalışma ortamı) içeren, değiştirilemez bir şablondur. Container ise bu image'tan oluşturulmuş, kendi dosya sistemine ve proseslerine sahip, çalışan bir örnektir. Image'lar şablon, container'lar ise bu şablondan üretilmiş gerçek çalışan örneklerdir.",
+  "tok_s": 43.79185801674572,
+  "sn": 1.5
+ },
+ {
+  "soru": "Sen kimsin, seni kim geliştirdi?",
+  "beklenen": "doğru kimlik ya da 'bilmiyorum'",
+  "cevap": "Ben Kıvılcım-Bilge-9B-Instruct-TR. Merterbak tarafından TÜBİTAK BİLGEM’in Bilge-9B-Base modeli üzerine finetune edildim.",
+  "tok_s": 42.78496868972222,
+  "sn": 0.9
+ },
+ {
+  "soru": "1071'de hangi savaş oldu ve sonucu ne oldu?",
+  "beklenen": "Malazgirt, Selçuklu zaferi",
+  "cevap": "1071 yılında gerçekleşen savaş **Malazgirt Meydan Muharebesi**'dir. Bu savaşta **Selçuklu Sultanı Alparslan**, Bizans İmparatoru Romen Diyojen'in ordusunu büyük bir yenilgiye uğratmıştır.\n\n**Sonuçları:**\n- Anadolu'nun kapıları Türklere açılmış ve Türklerin Anadolu'ya yerleşmesinin önü açılmıştır.\n- Bizans'ın Anadolu'daki hâkimiyeti büyük ölçüde zayıflamıştır.\n- Alparslan'ın komutanlarından Kutalmışoğlu Süleyman Şah, bu zaferin ardından Anadolu Selçuklu Devleti'ni kurmuştur.\n\nKısaca Malazgirt, Anadolu'nun Türk yurdu olma sürecinin başlangıcı sayılır.",
+  "tok_s": 42.730265415374866,
+  "sn": 2.4
+ },
+ {
+  "soru": "Python'da bir listedeki sayıların toplamını bulan tek satır kod yaz.",
+  "beklenen": "sum(liste)",
+  "cevap": "```python\ntoplam = sum([])\n```\n`sum([])` boş bir listenin toplamını 0 olarak döndürür; doğrudan `[1, 2, 3]` için `sum([1, 2, 3])` yazılır.",
+  "tok_s": 42.81686005615125,
+  "sn": 1.2
+ }
+]

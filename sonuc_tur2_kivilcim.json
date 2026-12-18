@@ -1,0 +1,156 @@
+{
+ "C": {
+  "dogru": 16,
+  "iska": []
+ },
+ "D": {
+  "dogru": 9,
+  "satir": [
+   [
+    "Bende seninle gelmek istiyorum.",
+    "Ben de seninle gelmek istiyorum.",
+    "Bende seninle gelmek istiyorum.",
+    false
+   ],
+   [
+    "Kitabı masanın üstünde unutmuşum.",
+    "Kitabı masanın üstünde unutmuşum.",
+    "Kitabı masanın üstünde unutmuşum.",
+    true
+   ],
+   [
+    "Okulda çok eğlendik, sende gelseydin.",
+    "Okulda çok eğlendik, sen de gelseydin.",
+    "Okulda çok eğlendik, sen de gelseydin.",
+    true
+   ],
+   [
+    "Biliyorumki yarın sınav var.",
+    "Biliyorum ki yarın sınav var.",
+    "Biliyorum ki yarın sınav var.",
+    true
+   ],
+   [
+    "Yarın gelecekmisin?",
+    "Yarın gelecek misin?",
+    "Yarın gelecek misin?",
+    true
+   ],
+   [
+    "Evdeki hesap çarşıya uymaz.",
+    "Evdeki hesap çarşıya uymaz.",
+    "Evdeki hesap çarşıya uymaz.",
+    true
+   ],
+   [
+    "Öğretmende bu konuyu bilmiyordu.",
+    "Öğretmen de bu konuyu bilmiyordu.",
+    "Öğretmen de bu konuyu bilmiyordu.",
+    true
+   ],
+   [
+    "Sınavı geçtim mi bilmiyorum.",
+    "Sınavı geçtim mi bilmiyorum.",
+    "Sınavı geçtim mi bilmiyorum.",
+    true
+   ],
+   [
+    "Herşey yolunda gibi görünüyor.",
+    "Her şey yolunda gibi görünüyor.",
+    "Her şey yolunda gibi görünüyor.",
+    true
+   ],
+   [
+    "Toplantı yarın saat üçde başlayacak.",
+    "Toplantı yarın saat üçte başlayacak.",
+    "Toplantı yarın saat üçte başlayacak.",
+    true
+   ]
+  ]
+ },
+ "E": {
+  "dogru": 15,
+  "satir": [
+   [
+    "ÖRNEK BANKASI · EFT DEKONTU · İşlem tarihi: 03.12.",
+    {
+     "tarih": "03.12.2026",
+     "gonderen": "Ayşe Demir",
+     "alici": "Kuzey Kırtasiye Ltd. Şti.",
+     "tutar": "1.250,00 TL"
+    },
+    {
+     "tarih": "03.12.2026",
+     "gonderen": "Ayşe Demir",
+     "alici": "Kuzey Kırtasiye Ltd. Şti.",
+     "tutar": "1.250,00 TL"
+    },
+    4
+   ],
+   [
+    "Havale bilgisi — 28 Kasım 2026. Mehmet Yılmaz hesa",
+    {
+     "tarih": "28 Kasım 2026",
+     "gonderen": "Mehmet Yılmaz",
+     "alici": "Deniz Apartmanı Yönetimi",
+     "tutar": "850 TL"
+    },
+    {
+     "tarih": "28 Kasım 2026",
+     "gonderen": "Mehmet Yılmaz",
+     "alici": "Deniz Apartmanı Yönetimi",
+     "tutar": 850
+    },
+    3
+   ],
+   [
+    "Alıcı: Elif Kaya | Gönderen: Örnek Üniversitesi Bu",
+    {
+     "tarih": "15/10/2026",
+     "gonderen": "Örnek Üniversitesi Burs Ofisi",
+     "alici": "Elif Kaya",
+     "tutar": "2.000,00 TL"
+    },
+    {
+     "tarih": "15/10/2026",
+     "gonderen": "Örnek Üniversitesi Burs Ofisi",
+     "alici": "Elif Kaya",
+     "tutar": 2000.0
+    },
+    3
+   ],
+   [
+    "Sayın Can Öztürk, 09.12.2026 tarihinde Mavi Kafe'y",
+    {
+     "tarih": "09.12.2026",
+     "gonderen": "Can Öztürk",
+     "alici": "Mavi Kafe",
+     "tutar": "187,50 TL"
+    },
+    {
+     "tarih": "09.12.2026",
+     "gonderen": "Can Öztürk",
+     "alici": "Mavi Kafe",
+     "tutar": 187.5
+    },
+    3
+   ],
+   [
+    "Bu bir dekont değildir. Kampanya: yeni kart başvur",
+    {
+     "tarih": null,
+     "gonderen": null,
+     "alici": null,
+     "tutar": null
+    },
+    {
+     "tarih": null,
+     "gonderen": "metinde yok",
+     "alici": "metinde yok",
+     "tutar": null
+    },
+    2
+   ]
+  ]
+ }
+}

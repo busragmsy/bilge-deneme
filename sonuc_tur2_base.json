@@ -1,0 +1,212 @@
+{
+ "C": {
+  "dogru": 0,
+  "iska": [
+   [
+    "Hocamız konuyu o kadar güzel anlattı ki ilk kez anladım.",
+    "olumlu",
+    "pozitif"
+   ],
+   [
+    "Yurt odası buz gibiydi, bütün gece üşüdüm.",
+    "olumsuz",
+    "negatif"
+   ],
+   [
+    "Kablosuz ağ bu dönem uçuyor, hiç kopmadı.",
+    "olumlu",
+    "pozitif"
+   ],
+   [
+    "Staj defterimi teslim ettim ama haftalardır ses yok.",
+    "olumsuz",
+    "nötr"
+   ],
+   [
+    "Spor salonu yenilenmiş, aletler pırıl pırıl.",
+    "olumlu",
+    "pozitif"
+   ],
+   [
+    "Not itirazıma bir ay sonra cevap geldi, o da yanlış.",
+    "olumsuz",
+    "negatif"
+   ],
+   [
+    "Kulüp etkinliği harikaydı, yeni arkadaşlar edindim.",
+    "olumlu",
+    "olumu"
+   ],
+   [
+    "Danışmanıma üç kez mail attım, bir kez bile dönmedi.",
+    "olumsuz",
+    "negatif"
+   ],
+   [
+    "Fena değil diyeceğim ama değil, berbattı.",
+    "olumsuz",
+    "negatif"
+   ],
+   [
+    "Beklemediğim kadar iyi geçti, çok şaşırdım.",
+    "olumlu",
+    "pozitif"
+   ],
+   [
+    "Bu kadar kötü bir sınav organizasyonu görmedim.",
+    "olumsuz",
+    "negatif"
+   ],
+   [
+    "Hiç pişman değilim bu bölümü seçtiğime.",
+    "olumlu",
+    "pozitif"
+   ],
+   [
+    "Kantin pahalı ama en azından temiz.",
+    "olumlu",
+    "karışık"
+   ],
+   [
+    "Hoca iyi niyetli ama anlatımı karışık, hiçbir şey anlamadık.",
+    "olumsuz",
+    "negatif"
+   ],
+   [
+    "Kampüs bahçesi baharda gerçekten görülmeye değer.",
+    "olumlu",
+    "nötr"
+   ],
+   [
+    "Harç parası yatırdım, sistem hâlâ borçlu gösteriyor.",
+    "olumsuz",
+    "negatif"
+   ]
+  ]
+ },
+ "D": {
+  "dogru": 0,
+  "satir": [
+   [
+    "Bende seninle gelmek istiyorum.",
+    "Ben de seninle gelmek istiyorum.",
+    "Ben sizinle birlikte olmak isterim.",
+    false
+   ],
+   [
+    "Kitabı masanın üstünde unutmuşum.",
+    "Kitabı masanın üstünde unutmuşum.",
+    "Kitabın masada olduğunu unuttum.",
+    false
+   ],
+   [
+    "Okulda çok eğlendik, sende gelseydin.",
+    "Okulda çok eğlendik, sen de gelseydin.",
+    "Okul da biz birlikte eğlenelim.",
+    false
+   ],
+   [
+    "Biliyorumki yarın sınav var.",
+    "Biliyorum ki yarın sınav var.",
+    "Yarın sınavın olduğunu biliyorum.",
+    false
+   ],
+   [
+    "Yarın gelecekmisin?",
+    "Yarın gelecek misin?",
+    "Gelecek misin?",
+    false
+   ],
+   [
+    "Evdeki hesap çarşıya uymaz.",
+    "Evdeki hesap çarşıya uymaz.",
+    "Evde yapılan hesaplar, çarşıdaki hesaplara benzemez.",
+    false
+   ],
+   [
+    "Öğretmende bu konuyu bilmiyordu.",
+    "Öğretmen de bu konuyu bilmiyordu.",
+    "Bu konuda öğretmen bilmiyor.",
+    false
+   ],
+   [
+    "Sınavı geçtim mi bilmiyorum.",
+    "Sınavı geçtim mi bilmiyorum.",
+    "Sınavdan geçtiğimi bilmiyordum.",
+    false
+   ],
+   [
+    "Herşey yolunda gibi görünüyor.",
+    "Her şey yolunda gibi görünüyor.",
+    "Her şey yolundadır.",
+    false
+   ],
+   [
+    "Toplantı yarın saat üçde başlayacak.",
+    "Toplantı yarın saat üçte başlayacak.",
+    "Yarın toplantı sabah 3'te başlayacaktır.",
+    false
+   ]
+  ]
+ },
+ "E": {
+  "dogru": 4,
+  "satir": [
+   [
+    "ÖRNEK BANKASI · EFT DEKONTU · İşlem tarihi: 03.12.",
+    {
+     "tarih": "03.12.2026",
+     "gonderen": "Ayşe Demir",
+     "alici": "Kuzey Kırtasiye Ltd. Şti.",
+     "tutar": "1.250,00 TL"
+    },
+    "{\"tarih\":\"01/02\", \"gonderen\":null,\"alici\":[\"Kuzey Kirtasiye Limited Şirketi\"],\"tutar\":[1250],\"aciklama\":\"\",\"islem_tarihi\":{\"date:\"03 12\"}}",
+    0
+   ],
+   [
+    "Havale bilgisi — 28 Kasım 2026. Mehmet Yılmaz hesa",
+    {
+     "tarih": "28 Kasım 2026",
+     "gonderen": "Mehmet Yılmaz",
+     "alici": "Deniz Apartmanı Yönetimi",
+     "tutar": "850 TL"
+    },
+    "{date:\"27/11\", gonderen\":\"Mehmet Yilmaz\",\"alinan_hesaplar\":[\"Deniz Apartmani Yonetimi\"],\"miktar\":[\"Aidat\"]}",
+    0
+   ],
+   [
+    "Alıcı: Elif Kaya | Gönderen: Örnek Üniversitesi Bu",
+    {
+     "tarih": "15/10/2026",
+     "gonderen": "Örnek Üniversitesi Burs Ofisi",
+     "alici": "Elif Kaya",
+     "tutar": "2.000,00 TL"
+    },
+    "{",
+    0
+   ],
+   [
+    "Sayın Can Öztürk, 09.12.2026 tarihinde Mavi Kafe'y",
+    {
+     "tarih": "09.12.2026",
+     "gonderen": "Can Öztürk",
+     "alici": "Mavi Kafe",
+     "tutar": "187,50 TL"
+    },
+    "{",
+    0
+   ],
+   [
+    "Bu bir dekont değildir. Kampanya: yeni kart başvur",
+    {
+     "tarih": null,
+     "gonderen": null,
+     "alici": null,
+     "tutar": null
+    },
+    "{'date': '2024-01', '\"type\":\"new_card\",\"amount\":\"\",\"description\" : \"\"}",
+    4
+   ]
+  ]
+ }
+}
